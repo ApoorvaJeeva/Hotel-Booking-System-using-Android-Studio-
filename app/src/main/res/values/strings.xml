@@ -1,0 +1,61 @@
+<resources>
+    <string name="app_name">HotelBooking_Application</string>
+    <string name="email_hint">Email</string>
+    <string name="password_hint">Password</string>
+    <string name="login_button">Login</string>
+    <string name="forgot_password">Forgot your password?</string>
+    <string name="sign_up">Don\'t have an account? Sign Up</string>
+
+
+    <string-array name="room_types">
+        <item>Single Room</item>
+        <item>Double Room</item>
+        <item>Family Room</item>
+        <item>Suite</item>
+    </string-array>
+
+    <string name="check_out_calendar_icon">Check out calendar icon</string>
+    <string name="check_in_calendar_icon">Check in calendar icon</string>
+
+    <string-array name="locations_array">
+        <item>Mumbai</item>
+        <item>Delhi</item>
+        <item>Bengaluru</item>
+        <item>Hyderabad</item>
+        <item>Ahmedabad</item>
+        <item>Chennai</item>
+        <item>Kolkata</item>
+        <item>Pune</item>
+        <item>Jaipur</item>
+        <item>Lucknow</item>
+        <item>Kanpur</item>
+        <item>Nagpur</item>
+        <item>Indore</item>
+        <item>Thane</item>
+        <item>Bhopal</item>
+        <item>Patna</item>
+        <item>Vadodara</item>
+        <item>Agra</item>
+        <item>Nashik</item>
+        <item>Meerut</item>
+        <item>Rajkot</item>
+        <item>Kalyan</item>
+        <item>Vasai</item>
+        <item>Madurai</item>
+        <item>Raipur</item>
+        <item>Kota</item>
+        <item>Guwahati</item>
+        <item>Chandigarh</item>
+        <item>Solapur</item>
+        <item>Hubli</item>
+        <item>Mysore</item>
+    </string-array>
+
+    <string-array name="payment_methods_array">
+        <item>Credit Card</item>
+        <item>Debit Card</item>
+        <item>Net Banking</item>
+        <item>UPI</item>
+    </string-array>
+
+</resources>

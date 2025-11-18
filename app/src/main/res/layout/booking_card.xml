@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_margin="8dp"
+    app:cardCornerRadius="8dp"
+    app:cardElevation="4dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:id="@+id/hotelName"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Hotel Name"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/location"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Location"
+            android:textSize="14sp" />
+
+        <TextView
+            android:id="@+id/guests"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Guests: 0"
+            android:textSize="14sp" />
+
+        <TextView
+            android:id="@+id/roomCount"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Rooms Booked: 0"
+            android:textSize="14sp" />
+
+        <TextView
+            android:id="@+id/checkInDate"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Check-In: DD/MM/YYYY"
+            android:textSize="14sp" />
+
+        <TextView
+            android:id="@+id/checkOutDate"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Check-Out: DD/MM/YYYY"
+            android:textSize="14sp" />
+
+
+
+    </LinearLayout>
+
+</androidx.cardview.widget.CardView>
